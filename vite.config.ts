@@ -101,7 +101,7 @@ function figmaSiteConfiguration(config: FigmaSiteConfiguration, base = '/'): Plu
     return `${normalizedBase}${assetPath.replace(/^\/+/, '')}`
   }
 
-  const title = config.title ?? "Figma Make App"
+  const title = config.title ?? "IT Helpdesk System"
   const description = config.description ?? ''
   // Imported HTML keeps its own favicon. New Makes use PNG because Google Search does not
   // support SVG favicons, even though browsers do.
