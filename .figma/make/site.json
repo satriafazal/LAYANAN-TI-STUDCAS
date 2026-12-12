@@ -1,0 +1,10 @@
+{
+  "description": "A company IT helpdesk portal for employees, support admins, and technicians to submit, assign, track, and resolve service tickets in one place.",
+  "robots": {
+    "index": false
+  },
+  "accessibility": {
+    "addBypassLinks": false,
+    "ignoreReducedMotion": false
+  }
+}
